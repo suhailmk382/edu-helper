@@ -23,7 +23,7 @@ To get EduHelper running locally, follow these steps:
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/suhailmk382/edu-helper
 cd EduHelper
 ```
 
